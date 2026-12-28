@@ -232,7 +232,7 @@ const CLUSTERS = [{"code": "P1", "domain": "Prepare the data", "name": "Connect 
 const IMAGES = {};   // exhibit image path -> data URI (only in pages that include exhibits)
 // Public website only (filled from public-site.json by build_coach.py): author/links for About + footer, and the
 // Firebase web config that switches on sign-up and per-user sync. Empty in the claude.ai artifact and offline copy.
-const SITE = {"author": {"name": "thuytrinht4", "bio": "", "links": [{"label": "GitHub", "url": "https://github.com/thuytrinht4"}]}, "firebase": null};
+const SITE = {"author": {"name": "thuytrinht4", "bio": "", "links": [{"label": "GitHub", "url": "https://github.com/thuytrinht4"}]}, "firebase": {"apiKey": "AIzaSyCWTAyb_YwWWQ7eOaZTzza2LEc1vAQoOVA", "authDomain": "pl300-coach.firebaseapp.com", "projectId": "pl300-coach", "appId": "1:261125012247:web:988114bdbf42370c515552"}};
 const FB = SITE.firebase || null;
 const DOMAINS = [
   {key:"Prepare the data", short:"Prepare", w:.27},
